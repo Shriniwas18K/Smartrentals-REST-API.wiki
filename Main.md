@@ -1,5 +1,3 @@
-Welcome to the properties-crud wiki!
-
 # Property-CRUD Operations API
 
 ## Overview
